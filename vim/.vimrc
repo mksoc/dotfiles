@@ -1,4 +1,5 @@
 " Settings
+set t_TI= t_TE=
 set runtimepath^=/homedir/mandorno/.vim
 set number
 set tabstop=4
