@@ -44,3 +44,9 @@ ln -snf $(realpath ./nvim) $HOME/.config
 echo "Copying WezTerm config..."
 make_backup .wezterm.lua
 ln -snf $(realpath ./.wezterm.lua) $HOME
+
+echo "Copying OpenCode config..."
+make_backup .config/opencode/opencode.jsonc
+ln -snf $(realpath ./opencode/opencode.jsonc) $HOME/.config/opencode/opencode.jsonc
+make_backup .config/opencode/cli.json
+ln -snf $(realpath ./opencode/cli.json) $HOME/.config/opencode/cli.json

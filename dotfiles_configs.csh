@@ -6,4 +6,6 @@ set DOTFILES_CONFIGS = ( \
     "zsh/.zshrc:.zshrc" \
     "zsh/.zshrc.cern-mic:.zshrc.cern-mic" \
     "lazygit/config.yml:.config/lazygit/config.yml" \
+    "opencode/opencode.jsonc:.config/opencode/opencode.jsonc" \
+    "opencode/cli.json:.config/opencode/cli.json" \
 )
