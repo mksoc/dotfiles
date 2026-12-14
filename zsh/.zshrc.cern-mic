@@ -5,6 +5,14 @@ export PATH=/cerneda/various/RHELx86/gtkwave-3.4.0/bin/:$PATH
 export PATH=/homedir/mandorno/.local/bin:$PATH
 export SHELL=/homedir/mandorno/.local/bin/zsh
 
+# Locale: the macOS GUI session exports LC_CTYPE=UTF-8 and ssh forwards it,
+# but "UTF-8" is not a valid locale on this machine, so every perl process
+# (e.g. those spawned by gp/decm) warns "Setting locale failed". Sanitize it.
+if [[ ${LC_CTYPE:-} == "UTF-8" ]]; then
+    unset LC_CTYPE
+    export LANG=C.UTF-8
+fi
+
 # Prompt
 function get_gp {
   # Check if $HOME starts with /projects
